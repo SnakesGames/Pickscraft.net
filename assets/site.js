@@ -1,5 +1,5 @@
 const SITE = {
-  ip: "play.pickscraft.net",        // the address players type in Minecraft
+  ip: "pickscraft.playit.plus",        // the address players type in Minecraft
   version: "1.21.11",
   discord: "https://discord.gg/ZAA3FVK6ev",                      // e.g. "https://discord.gg/yourcode"  (empty = button hidden)
   store: "",                        // your Tebex webstore, e.g. "https://pickscraft.tebex.io"
