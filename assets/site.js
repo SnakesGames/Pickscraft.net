@@ -1,10 +1,7 @@
-/* =====================================================================
-   PICKSCRAFT WEBSITE SETTINGS - edit these, every page uses them.
-   ===================================================================== */
 const SITE = {
   ip: "play.pickscraft.net",        // the address players type in Minecraft
   version: "1.21.11",
-  discord: "",                      // e.g. "https://discord.gg/yourcode"  (empty = button hidden)
+  discord: "https://discord.gg/ZAA3FVK6ev",                      // e.g. "https://discord.gg/yourcode"  (empty = button hidden)
   store: "",                        // your Tebex webstore, e.g. "https://pickscraft.tebex.io"
   email: "support@pickscraft.net",  // shown on the legal pages
   // Credit packages shown on store.html. Make them match the packages in your Tebex store.
