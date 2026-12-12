@@ -2,10 +2,13 @@
    PICKSCRAFT WEBSITE SETTINGS - edit these, every page uses them.
    ===================================================================== */
 const SITE = {
-  ip: "play.pickscraft.net",        // the address players type in Minecraft
+  ip: "pickscraft.mctun.net",       // the address players type in Minecraft (Java)
   version: "1.21.11",
-  discord: "",                      // e.g. "https://discord.gg/yourcode"  (empty = button hidden)
-  store: "",                        // your Tebex webstore, e.g. "https://pickscraft.tebex.io"
+  bedrockIp: "",                    // Bedrock address if it is different from ip (e.g. a separate UDP tunnel); empty = same as ip
+  bedrockPort: 19132,               // Bedrock port (Geyser)
+  launch: "",                       // launch countdown, e.g. "2026-12-20T18:00:00-05:00" (empty = no countdown)
+  discord: "https://discord.gg/4besUXDQwy",
+  store: "https://pickscraft-shop.tebex.io/",   // your Tebex webstore
   email: "support@pickscraft.net",  // shown on the legal pages
   // Credit packages shown on store.html. Make them match the packages in your Tebex store.
   // Each Tebex package should run on the proxy console:  ncredits buy {username} <credits>
@@ -32,6 +35,8 @@ const SITE = {
 
   for (const el of $$("[data-ip]")) el.textContent = SITE.ip;
   for (const el of $$("[data-version]")) el.textContent = SITE.version;
+  for (const el of $$("[data-port]")) el.textContent = SITE.bedrockPort;
+  for (const el of $$("[data-bip]")) el.textContent = SITE.bedrockIp || SITE.ip;
   for (const el of $$("[data-email]")) {
     el.textContent = SITE.email;
     if (el.tagName === "A") el.href = "mailto:" + SITE.email;
@@ -134,6 +139,30 @@ const SITE = {
       card.append(h, p, a);
       votes.appendChild(card);
     });
+  }
+
+  // launch countdown
+  const launchEls = $$("[data-launch]");
+  const at = SITE.launch ? Date.parse(SITE.launch) : NaN;
+  if (launchEls.length && !isNaN(at) && at > Date.now()) {
+    const tick = () => {
+      let t = Math.max(0, Math.floor((at - Date.now()) / 1000));
+      const d = Math.floor(t / 86400); t %= 86400;
+      const h = Math.floor(t / 3600); t %= 3600;
+      const m = Math.floor(t / 60), sec = t % 60;
+      const parts = [[d, "days"], [h, "hours"], [m, "min"], [sec, "sec"]];
+      for (const el of launchEls) {
+        el.hidden = false;
+        const box = el.querySelector(".cd");
+        box.innerHTML = parts.map(([n, l]) => `<span><b>${String(n).padStart(2, "0")}</b><small>${l}</small></span>`).join("");
+      }
+      if (at <= Date.now()) {
+        for (const el of launchEls) el.querySelector("h3").textContent = "We're live! Join now";
+        clearInterval(timer);
+      }
+    };
+    const timer = setInterval(tick, 1000);
+    tick();
   }
 
   // live status (works on your real website; preview pages can't reach the status API)
