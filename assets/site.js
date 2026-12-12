@@ -1,11 +1,11 @@
 const SITE = {
-  ip: "pickscraft.playit.plus",        // the address players type in Minecraft
+  ip: "pickscraft.mctun.net",        // the address players type in Minecraft
   version: "1.21.11",
-  bedrockIp: "",                    // Bedrock address if it is different from ip (e.g. a separate UDP tunnel); empty = same as ip
+  bedrockIp: "bedrock.pickscraft.mctun.net",                    // Bedrock address if it is different from ip (e.g. a separate UDP tunnel); empty = same as ip
   bedrockPort: 19132,               // Bedrock port (Geyser)
-  launch: "",                       // launch countdown, e.g. "2026-12-20T18:00:00-05:00" (empty = no countdown)
+  launch: "2026-12-21T18:00:00-05:00",                       // launch countdown, e.g. "2026-12-20T18:00:00-05:00" (empty = no countdown)
   discord: "https://discord.gg/ZAA3FVK6ev",                      // e.g. "https://discord.gg/yourcode"  (empty = button hidden)
-  store: "",                        // your Tebex webstore, e.g. "https://pickscraft.tebex.io"
+  store: "https://pickscraft-shop.tebex.io/",                        // your Tebex webstore, e.g. "https://pickscraft.tebex.io"
   email: "support@pickscraft.net",  // shown on the legal pages
   // Credit packages shown on store.html. Make them match the packages in your Tebex store.
   // Each Tebex package should run on the proxy console:  ncredits buy {username} <credits>
