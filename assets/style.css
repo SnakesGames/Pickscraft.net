@@ -165,3 +165,4 @@ footer{background:#0c0819;border-top:1px solid var(--line);padding:56px 0 28px;c
 .gmode{border-top:4px solid var(--c,#ffd02a)}
 .gmode h3{color:var(--c,#ffd02a)}
 .gmode .meta{color:var(--soft);font-size:14px;margin-top:10px}
+.bip{margin:8px 2px 0;font-size:14px;color:var(--soft)}.bip b{color:var(--text,#f3efff)}
