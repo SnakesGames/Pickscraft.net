@@ -6,9 +6,9 @@ const SITE = {
   version: "1.21.11",
   bedrockIp: "bedrock.pickscraft.mctun.net", // Bedrock address (empty = same as ip)
   bedrockPort: 19132,               // Bedrock port (Geyser)
-  launch: "2026-12-21T18:00:00-05:00", // launch countdown, e.g. "2026-12-20T18:00:00-05:00" (empty = no countdown)
-  discord: "https://discord.gg/ZAA3FVK6ev",
-  store: "https://pickscraft-shop.tebex.io/",   // your Tebex webstore,
+  launch: "",                       // launch countdown, e.g. "2026-12-20T18:00:00-05:00" (empty = no countdown)
+  discord: "https://discord.gg/4besUXDQwy",
+  store: "https://pickscraft-shop.tebex.io/",   // your Tebex webstore
   email: "support@pickscraft.net",  // shown on the legal pages
   // Credit packages shown on store.html. Make them match the packages in your Tebex store.
   // Each Tebex package should run on the proxy console:  ncredits buy {username} <credits>
