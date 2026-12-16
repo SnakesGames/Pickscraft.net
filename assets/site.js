@@ -21,10 +21,10 @@ const SITE = {
   ],
   // Vote sites (vote.html). Add the link to your server's page on each list.
   vote: [
-    { name: "Minecraft-MP", url: "" },
-    { name: "MinecraftServers.org", url: "" },
-    { name: "Minecraft-Server-List", url: "" },
-    { name: "TopG", url: "" }
+    { name: "Minecraft-MP", url: "https://minecraft-mp.com/server-s368404" },
+    { name: "MinecraftServers.org", url: "https://minecraftservers.org/server/697640" },
+    { name: "Minecraft-Server-List", url: "https://minecraft-server-list.com/server/520368/" },
+    { name: "TopG", url: "https://topg.org/minecraft-servers/server-682599" }
   ]
 };
 /* ===================================================================== */
